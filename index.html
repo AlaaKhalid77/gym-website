@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALAA GYM | Premium Fitness</title>
+   
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="GYM.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="GYM1.html" class="logo">
+            <i class="fa-solid fa-dumbbell logo-icon"></i>ELSAADANY <span>GYM</span>
+        </a>
+        <nav class="nav-links">
+            <a href="index.html" class="active">الرئيسية</a>
+            <a href="GYM2.html">التمارين</a>
+            <a href="GYM3.html">عن الجيم</a>
+            <a href="GYM4.html">تواصل معنا</a>
+        </nav>
+        <a href="#pricing" class="btn-primary">اشترك الآن</a>
+    </header>
+
+    
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-tag">تحدّ حدُودَك اليوم</span>
+            <h1>اصنع جسم <span>مثالي</span> قوة، لياقة، وإرادة</h1>
+            <p>أحدث الأجهزة الرياضية العالمية مع نخبة من أفضَل المدربين المعتمدين لمساعدتك في تحقيق أهدافك.</p>
+            <div class="hero-buttons">
+                <a href="#pricing" class="btn-primary btn-large"><i class="fa-solid fa-bolt"></i> اختر خطتك</a>
+                <a href="GYM2.html" class="btn-secondary btn-large">استكشف التمارين</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="stats-bar">
+        <div class="stat-item">
+            <h3>+15</h3>
+            <p>مدرب احترافي</p>
+        </div>
+        <div class="stat-item">
+            <h3>+500</h3>
+            <p>عضو مشترك</p>
+        </div>
+        <div class="stat-item">
+            <h3>+100</h3>
+            <p>معدة حديثة</p>
+        </div>
+    </div>
+
+   
+    <section class="pricing" id="pricing">
+        <div class="section-header">
+            <span class="sub-title">الأسعار والخطط</span>
+            <h2 class="section-title">خطط <span>الاشتراك</span></h2>
+        </div>
+        
+        <div class="pricing-container">
+           
+            <div class="price-card">
+                <div class="card-header">
+                    <h3>الخطة الأساسية</h3>
+                    <p class="plan-desc">مناسبة للبدايات والتمارين اليومية</p>
+                </div>
+                <div class="price">300 <span>ج.م / شهرياً</span></div>
+                <ul class="features-list">
+                    <li><i class="fa-solid fa-circle-check"></i> دخول صالة الحديد والاستشعار</li>
+                    <li><i class="fa-solid fa-circle-check"></i> خزانة ملابس خاصة</li>
+                    <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> متابعة مع مدرب خاص</li>
+                    <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> برنامج تغذية مخصص</li>
+                </ul>
+                <button class="btn-card">اختر الخطة</button>
+            </div>
+
+            
+            <div class="price-card featured">
+                <div class="badge">الأكثر طلباً 🔥</div>
+                <div class="card-header">
+                    <h3>الخطة الاحترافية</h3>
+                    <p class="plan-desc">الخيار الأفضل للنتائج السريعة</p>
+                </div>
+                <div class="price">500 <span>ج.م / شهرياً</span></div>
+                <ul class="features-list">
+                    <li><i class="fa-solid fa-circle-check"></i> دخول شامل لكل الصالات والكارديو</li>
+                    <li><i class="fa-solid fa-circle-check"></i> خزانة خاصة + سونا ومساج</li>
+                    <li><i class="fa-solid fa-circle-check"></i> برنامج تغذية أسبوعي مخصص</li>
+                    <li><i class="fa-solid fa-circle-check"></i> جلسة قياس InBody شهرياً</li>
+                </ul>
+                <button class="btn-primary btn-full">اشترك الآن</button>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="bmi-section">
+        <div class="bmi-container">
+            <div class="bmi-text">
+                <span class="sub-title">صحتك تهمنا</span>
+                <h2>احسب <span>مؤشر كتلة جسمك (BMI)</span></h2>
+                <p>تعرف على حالة جسمك والوزن المثالي لك في ثوانٍ معدودة للبدء في البرنامج المناسب.</p>
+            </div>
+            <div class="bmi-box">
+                <div class="bmi-inputs">
+                    <div class="input-group">
+                        <label>الوزن (كجم)</label>
+                        <input type="number" id="weight" placeholder="مثال: 75">
+                    </div>
+                    <div class="input-group">
+                        <label>الطول (سم)</label>
+                        <input type="number" id="height" placeholder="مثال: 175">
+                    </div>
+                </div>
+                <button id="calc-btn" class="btn-primary btn-full">احسب النتيجة الآن</button>
+                <div id="bmi-result" class="bmi-result"></div>
+            </div>
+        </div>
+    </section>
+
+   
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <i class="fa-solid fa-dumbbell"></i>ELSAADANY <span>GYM</span>
+            </div>
+            <p>&copy; 2026 Alaa Gym. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="GYM.js"></script>
+</body>
+</html>
